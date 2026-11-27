@@ -1,0 +1,6 @@
+{
+  "name": "Lumina",
+  "description": "Lumina — Invest in Skyline. Architectural residences and twilight skyline real-estate showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
